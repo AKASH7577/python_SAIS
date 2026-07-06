@@ -1,12 +1,12 @@
 """variables"""
 
-# sher = "harsh bhaiya"
+# sher = "Akash"
 
-# SheryiansSchool = "students" #pascal case
+# AkashBusiness = "students" #pascal case
 
-# sheryiansSchool = "students" #camel case
+# akashBusiness = "students" #camel case
 
-# sheryians_school = "students" #snake case
+# akash_business = "students" #snake case
 
 
 
